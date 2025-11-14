@@ -1,0 +1,9 @@
+.env
+*.pem
+*.Key
+secrets/
+node_modules/
+dist/
+build/
+# Logs
+*.log
